@@ -1,0 +1,262 @@
+{
+  "docId": "doc-sample",
+  "sourceUrl": "https://example.feishu.cn/docx/doc-sample",
+  "chunks": [
+    {
+      "id": "doc-sample",
+      "meta_map": {
+        "doc-sample": {
+          "title": "样例产品文档"
+        }
+      },
+      "block_sequence": [
+        "doc-sample",
+        "heading-overview",
+        "text-overview",
+        "heading-features",
+        "bullet-feature-1",
+        "bullet-feature-2",
+        "table-version",
+        "table-cell-1",
+        "table-text-1",
+        "table-cell-2",
+        "table-text-2",
+        "table-cell-3",
+        "table-text-3",
+        "table-cell-4",
+        "table-text-4",
+        "image-1"
+      ],
+      "block_map": {
+        "doc-sample": {
+          "id": "doc-sample",
+          "data": {
+            "type": "page",
+            "parent_id": "",
+            "children": [
+              "heading-overview",
+              "text-overview",
+              "heading-features",
+              "bullet-feature-1",
+              "bullet-feature-2",
+              "table-version",
+              "image-1"
+            ]
+          }
+        },
+        "heading-overview": {
+          "id": "heading-overview",
+          "data": {
+            "type": "heading1",
+            "parent_id": "doc-sample",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "一、概述"
+                }
+              }
+            }
+          }
+        },
+        "text-overview": {
+          "id": "text-overview",
+          "data": {
+            "type": "text",
+            "parent_id": "doc-sample",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "这是一段正文，用来验证 Feishu Docx 正文抽取。"
+                }
+              }
+            }
+          }
+        },
+        "heading-features": {
+          "id": "heading-features",
+          "data": {
+            "type": "heading2",
+            "parent_id": "doc-sample",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "二、功能清单"
+                }
+              }
+            }
+          }
+        },
+        "bullet-feature-1": {
+          "id": "bullet-feature-1",
+          "data": {
+            "type": "bullet",
+            "parent_id": "doc-sample",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "支持日历事件展示"
+                }
+              }
+            }
+          }
+        },
+        "bullet-feature-2": {
+          "id": "bullet-feature-2",
+          "data": {
+            "type": "bullet",
+            "parent_id": "doc-sample",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "支持赛事难度分析"
+                }
+              }
+            }
+          }
+        },
+        "table-version": {
+          "id": "table-version",
+          "data": {
+            "type": "table",
+            "parent_id": "doc-sample",
+            "rows_id": [
+              "row-header",
+              "row-body"
+            ],
+            "columns_id": [
+              "col-version",
+              "col-content"
+            ],
+            "cell_set": {
+              "row-headercol-version": {
+                "block_id": "table-cell-1"
+              },
+              "row-headercol-content": {
+                "block_id": "table-cell-2"
+              },
+              "row-bodycol-version": {
+                "block_id": "table-cell-3"
+              },
+              "row-bodycol-content": {
+                "block_id": "table-cell-4"
+              }
+            }
+          }
+        },
+        "table-cell-1": {
+          "id": "table-cell-1",
+          "data": {
+            "type": "table_cell",
+            "parent_id": "table-version",
+            "children": [
+              "table-text-1"
+            ]
+          }
+        },
+        "table-text-1": {
+          "id": "table-text-1",
+          "data": {
+            "type": "text",
+            "parent_id": "table-cell-1",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "版本"
+                }
+              }
+            }
+          }
+        },
+        "table-cell-2": {
+          "id": "table-cell-2",
+          "data": {
+            "type": "table_cell",
+            "parent_id": "table-version",
+            "children": [
+              "table-text-2"
+            ]
+          }
+        },
+        "table-text-2": {
+          "id": "table-text-2",
+          "data": {
+            "type": "text",
+            "parent_id": "table-cell-2",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "变更内容"
+                }
+              }
+            }
+          }
+        },
+        "table-cell-3": {
+          "id": "table-cell-3",
+          "data": {
+            "type": "table_cell",
+            "parent_id": "table-version",
+            "children": [
+              "table-text-3"
+            ]
+          }
+        },
+        "table-text-3": {
+          "id": "table-text-3",
+          "data": {
+            "type": "text",
+            "parent_id": "table-cell-3",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "v1.0"
+                }
+              }
+            }
+          }
+        },
+        "table-cell-4": {
+          "id": "table-cell-4",
+          "data": {
+            "type": "table_cell",
+            "parent_id": "table-version",
+            "children": [
+              "table-text-4"
+            ]
+          }
+        },
+        "table-text-4": {
+          "id": "table-text-4",
+          "data": {
+            "type": "text",
+            "parent_id": "table-cell-4",
+            "children": [],
+            "text": {
+              "initialAttributedTexts": {
+                "text": {
+                  "0": "初版"
+                }
+              }
+            }
+          }
+        },
+        "image-1": {
+          "id": "image-1",
+          "data": {
+            "type": "image",
+            "parent_id": "doc-sample",
+            "token": "img-sample-token"
+          }
+        }
+      }
+    }
+  ]
+}

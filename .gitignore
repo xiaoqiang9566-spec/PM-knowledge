@@ -1,0 +1,15 @@
+.DS_Store
+
+# Local app/session state
+.tmp/
+.codex_tmp/
+.claudian/
+.claude/
+
+# Obsidian local environment
+.obsidian/
+
+# Keep only the sample project in version control
+10_Projects/*
+!10_Projects/项目样板/
+!10_Projects/项目样板/**
